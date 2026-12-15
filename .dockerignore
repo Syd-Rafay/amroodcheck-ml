@@ -1,0 +1,12 @@
+.git
+.venv
+.idea
+__pycache__
+*/__pycache__
+*.pyc
+ios
+frontend_dev
+frontend_images
+report/~$*
+*.tar
+.DS_Store

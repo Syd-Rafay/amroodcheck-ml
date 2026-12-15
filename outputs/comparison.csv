@@ -1,0 +1,7 @@
+split,model,white_balance,images,accuracy,macro_f1
+validation,svm,False,51,0.9803921568627451,0.9803751803751805
+validation,forest,False,51,0.9803921568627451,0.9803751803751805
+validation,cnn,False,51,1.0,1.0
+validation,svm,True,51,1.0,1.0
+validation,forest,True,51,1.0,1.0
+validation,cnn,True,51,0.9803921568627451,0.9803751803751805
