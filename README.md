@@ -1,6 +1,8 @@
 # AmroodCheck — Guava Ripeness Classifier
 
-Three-stage guava ripeness classification (`0 unripe`, `1 semi-ripe`, `2 ripe`) using color baselines (SVM, Random Forest) and MobileNetV2 + Grad-CAM, with a Streamlit web demo, FastAPI local server, and iOS 16 SwiftUI app.
+Course project, built with AI coding tools. Three-stage guava ripeness classification (`0 unripe`, `1 semi-ripe`, `2 ripe`) using color baselines (SVM, Random Forest) and MobileNetV2 + Grad-CAM, with an offline-capable Streamlit web demo, FastAPI local server, and iOS 16 SwiftUI app.
+
+Saved validation results (`51` images, `validation` split) are recorded in [`outputs/comparison.csv`](outputs/comparison.csv) (`0.980`–`1.000` accuracy across `svm`, `forest`, and `cnn` with/without white balance).
 
 ## Setup (Python 3.11 `.venv`)
 
